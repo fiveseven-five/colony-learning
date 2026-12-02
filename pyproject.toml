@@ -1,0 +1,12 @@
+[project]
+name = "colony-learning"
+version = "0.1.0"
+description = "A self-scoring forecast learning loop: pre-registration, exact-horizon labels, purged holdouts, calibration and a promotion gate."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "FiveSevenFive" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["colony_learning"]
